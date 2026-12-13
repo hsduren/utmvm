@@ -37,3 +37,8 @@ native dependency payload.
 UVM 随附的 copyleft 原生组件对应源码、补丁及构建材料通过
 [GitHub Releases](https://github.com/hsduren/utmvm/releases) 按版本发布。每个
 UVM 构建都会提供与其原生依赖载荷对应的固定下载地址及 SHA-256 校验值。
+
+## Ubuntu guides
+
+- [Ubuntu on a Mac VM: Should you download ARM64 or AMD64?](docs/articles/ubuntu-mac-arm64-or-amd64.en.md)
+- [Mac 装 Ubuntu，镜像选 ARM64 还是 AMD64？](docs/articles/ubuntu-mac-arm64-or-amd64.md)
