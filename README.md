@@ -41,4 +41,5 @@ UVM 构建都会提供与其原生依赖载荷对应的固定下载地址及 SHA
 ## Ubuntu guides
 
 - [Ubuntu on a Mac VM: Should you download ARM64 or AMD64?](docs/articles/ubuntu-mac-arm64-or-amd64.en.md)
+- [M 系列 MacBook 安装 Windows 11](docs/articles/install-windows-11-on-mac-uvm.md) · [English](docs/articles/install-windows-11-on-mac-uvm.en.md)
 - [Mac 装 Ubuntu，镜像选 ARM64 还是 AMD64？](docs/articles/ubuntu-mac-arm64-or-amd64.md)
