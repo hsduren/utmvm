@@ -36,4 +36,4 @@ If the software has an installer, such as a PKG, run it inside the guest rather 
 
 A shared folder is accessible from both systems. Copy test data into the guest's own storage before performing destructive experiments. Keep important originals outside shared test directories. A virtual machine is not an absolute security sandbox, and untrusted software should not be given unnecessary permissions.
 
-The point is to test a specific action in a separate environment, not just confirm that an app opens. UVM is available on the Mac App Store; search for UVM to find it.
+The point is to test a specific action in a separate environment, not just confirm that an app opens.
